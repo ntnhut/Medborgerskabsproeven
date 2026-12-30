@@ -26,3 +26,4 @@ Fra og med vinteren 2021 blev medborgerskabsproeven udvidet fra 40 til 45 spørg
    :maxdepth: 1
 
    2016.12
+   2017.06

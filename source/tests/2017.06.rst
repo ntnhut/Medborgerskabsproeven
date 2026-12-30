@@ -1,0 +1,133 @@
+medborgerskabsproeven 2017 Juni
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Er Danmark medlem af NATO?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Hvor i Danmark ligger Aarhus?
+    1. [ ] På Sjælland.
+    2. [x] I Jylland.
+    3. [ ] På Fyn.
+
+    ## Hvornår er Danmarks Riges Grundlov fra?
+    1. [ ] 1661.
+    2. [ ] 1788.
+    3. [x] 1849.
+
+    ## Hvor mange regioner er Danmark opdelt i?
+    1. [x] 5.
+    2. [ ] 7.
+    3. [ ] 9.
+
+    ## DA og LO indgår aftaler for store dele af arbejdsmarkedet. Aftalerne drejer sig om fx løn, arbejdstid og ferie. Hvad hedder disse aftaler?
+    1. [ ] Arbejdspladsvurderinger.
+    2. [x] Kollektive overenskomster.
+
+    ## I 1700-tallet blev der gennemført nogle reformer. De betød blandt andet, at bønderne selv kunne bestemme, hvor de ville arbejde og bo. Hvilke reformer er der tale om?
+    1. [x] Landboreformer.
+    2. [ ] Velfærdsreformer.
+    3. [ ] Kommunalreformer.
+
+    ## Hvad markeres hvert år den 5. maj?
+    1. [ ] Genforeningen af Sønderjylland med Danmark.
+    2. [ ] Indførelsen af Danmarks Riges Grundlov.
+    3. [x] Befrielsen af Danmark efter Anden Verdenskrig.
+
+    ## Hvor mange års undervisningspligt er der i Danmark?
+    1. [ ] 7 år.
+    2. [x] 10 år.
+    3. [ ] 12 år.
+
+    ## Hvornår kan man tidligst få SU (Statens Uddannelsesstøtte)?
+    1. [ ] Når man fylder 15 år.
+    2. [x] Når man fylder 18 år.
+    3. [ ] Når man fylder 21 år.
+
+    ## Hvor ofte skal der ifølge grundloven afholdes Folketingsvalg?
+    1. [ ] Mindst hvert 3. år.
+    2. [x] Mindst hvert 4. år.
+    3. [ ] Mindst hvert 5. år.
+
+    ## Er vaccinationer mod børnesygdomme gratis?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Hvad er et samarbejdsudvalg?
+    1. [x] Et samarbejde i en virksomhed mellem ledelsen og de ansatte.
+    2. [ ] Et samarbejde mellem ledere i det offentlige og private.
+
+    ## Hvilken instans står normalt for driften af de offentlige børnehaver og vuggestuer?
+    1. [ ] Staten.
+    2. [ ] Regionerne.
+    3. [x] Kommunerne.
+
+    ## Hvor gamle skal unge være, før de må købe vin og øl?
+    1. [x] 16 år.
+    2. [ ] 18 år.
+    3. [ ] 20 år.
+
+    ## Hvilken arkitekt har tegnet Danmarks Nationalbank i København?
+    1. [ ] Jørn Utzon.
+    2. [x] Arne Jacobsen.
+    3. [ ] Henning Larsen.
+
+    ## Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?
+    1. [ ] Ja.
+    2. [x] Nej.
+
+    ## Hvad er det danske firma Novo Nordisk særlig kendt for at producere?
+    1. [ ] Høreapparater.
+    2. [ ] Vindmøller.
+    3. [x] Medicin.
+
+    ## Har kvinder normalt mulighed for at få økonomisk støtte under barselsorlov?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Har en medarbejder altid krav på at arbejde på deltid?
+    1. [ ] Ja.
+    2. [x] Nej.
+
+    ## Hvor mange medlemmer vælger Danmark til Europa-Parlamentet?
+    1. [x] 13.
+    2. [ ] 23.
+    3. [ ] 33.
+
+    ## Hvem var Danmarks første kvindelige statsminister?
+    1. [ ] Mette Frederiksen.
+    2. [x] Helle Thorning-Schmidt.
+    3. [ ] Margrethe Vestager.
+
+    ## Der sidder forældrerepræsentanter i en skolebestyrelse. Sidder der også elevrepræsentanter?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Hvilken organisation arbejder blandt andet for fri handel mellem medlemslandene?
+    1. [ ] NATO.
+    2. [ ] FN.
+    3. [x] EU.
+
+    ## Kan udlændinge stemme til folketingsvalg i Danmark?
+    1. [ ] Ja.
+    2. [x] Nej.
+
+    ## Har mænd normalt ret til at tage fædreorlov, når de er blevet fædre?
+    1. [x] Ja.
+    2. [ ] Nej.
