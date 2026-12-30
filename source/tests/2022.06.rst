@@ -1,0 +1,135 @@
+medborgerskabsproeven 2022 Juni
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Har man mulighed for at få økonomisk støtte under barselsorlov?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor stor en del af borgerne med stemmeret stemmer normalt, når der er folketingsvalg?
+    1. [ ] 40-50 procent
+    2. [ ] 60-70 procent
+    3. [x] 80-90 procent
+
+    ## Er det gratis at låne bøger på landets folkebiblioteker?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvortil kan man anke en afgørelse fra byretten?
+    1. [x] Landsretten
+    2. [ ] Højesteret
+
+    ## Hvor var danske soldater blandt andet udsendt til i 1990’erne som en del af FN’s styrker?
+    1. [ ] Afghanistan
+    2. [x] Bosnien
+    3. [ ] Libyen
+
+    ## Hvad var Yahya Hassan særligt kendt for?
+    1. [x] Han var digter
+    2. [ ] Han var fodboldspiller
+    3. [ ] Han var skuespiller
+
+    ## Hvordan bliver det afgjort, hvem der skal være konge eller dronning i Danmark?
+    1. [x] Den nye konge eller dronning arver tronen
+    2. [ ] Den nye konge eller dronning vælges af Folketinget
+    3. [ ] Den nye konge eller dronning udpeges af regeringen
+
+    ## Hvilken rettighed er beskyttet af grundloven?
+    1. [ ] Retten til bære våben
+    2. [ ] Retten til at have et arbejde
+    3. [x] Retten til selv at vælge religion
+
+    ## Hvilket land blev Danmark besat af den 9. april 1940?
+    1. [ ] Frankrig
+    2. [ ] Sverige
+    3. [x] Tyskland
+
+    ## Skal man være medlem af folkekirken for at blive begravet på en af folkekirkens kirkegårde?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvor har USA luftbasen Thulebasen?
+    1. [ ] Bornholm
+    2. [x] Grønland
+    3. [ ] Færøerne
+
+    ## I hvilken måned fejres sankthans?
+    1. [ ] I april
+    2. [ ] I maj
+    3. [x] I juni
+
+    ## Er Danmark medlem af De Forenede Nationer (FN)?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Kan man få dagpenge ved arbejdsløshed uden at være medlem af en arbejdsløshedskasse?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvilken forfatter har skrevet eventyret Den Grimme Ælling?
+    1. [ ] Karen Blixen
+    2. [x] H.C. Andersen
+    3. [ ] Benny Andersen
+
+    ## Hvad er den højeste karakter på 7-trins-skalaen?
+    1. [ ] 7
+    2. [ ] 10
+    3. [x] 12
+
+    ## For hvilken film vandt Thomas Vinterberg en Oscar i 2021?
+    1. [x] Druk
+    2. [ ] Pelle Erobreren
+    3. [ ] Kundskabens Træ
+
+    ## Hvilken rolle har Dronningen blandt andet?
+    1. [ ] Hun repræsenterer den danske regering i EU
+    2. [x] Hun underskriver nye love sammen med en minister
+    3. [ ] Hun holder åbningstalen ved Folketingets åbning i oktober
+
+    ## Hvad fremstiller den danske virksomhed LEGO?
+    1. [ ] Insulin
+    2. [ ] Vindmøller
+    3. [x] Byggeklodser
+
+    ## Hvad hedder farvandet mellem Jylland og Fyn?
+    1. [ ] Storebælt
+    2. [ ] Øresund
+    3. [x] Lillebælt
+
+    ## Hvem er ikke med i det danske rigsfællesskab?
+    1. [x] Island
+    2. [ ] Færøerne
+    3. [ ] Grønland
+
+    ## Hvor mange års undervisning skal børn i Danmark mindst have?
+    1. [ ] 7 år
+    2. [x] 10 år
+    3. [ ] 13 år
+
+    ## Må man danne en forening, hvis man ikke er dansk statsborger?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvem er den øverste politiske leder af en kommune?
+    1. [x] En borgmester
+    2. [ ] En kommunaldirektør
+
+    ## Hvilket område mistede Danmark blandt andet i 1864?
+    1. [ ] Norge
+    2. [ ] Skåne
+    3. [x] Slesvig

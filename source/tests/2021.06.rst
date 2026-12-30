@@ -1,0 +1,131 @@
+medborgerskabsproeven 2021 Juni
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Skal Folketingets medlemmer tilhøre et politisk parti?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvem var Danmarks første kvindelige statsminister?
+    1. [ ] Pia Olsen Dyhr
+    2. [ ] Sofie Carsten Nielsen
+    3. [x] Helle Thorning-Schmidt
+
+    ## Hvilken rettighed fik kvinder i forbindelse med grundlovsændringen i 1915?
+    1. [x] Retten til at stemme til den lovgivende forsamling
+    2. [ ] Retten til at få en abort til og med 12. graviditetsuge
+    3. [ ] Retten til at blive skilt fra en voldelig ægtemand
+
+    ## Må man danne en forening, hvis man ikke er dansk statsborger?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad hedder farvandet mellem Jylland og Fyn?
+    1. [ ] Storebælt
+    2. [ ] Øresund
+    3. [x] Lillebælt
+
+    ## Er det normalt gratis at være medlem af en fagforening?
+    1. [x] Nej
+    2. [ ] Ja
+
+    ## Hvornår blev Danmarks Riges Grundlov indført?
+    1. [ ] 1661
+    2. [ ] 1788
+    3. [x] 1849
+
+    ## Er undervisningen gratis på de offentlige gymnasier?
+    1. [ ] Nej
+    2. [x] Ja
+
+    ## Hvad er en straffeattest?
+    1. [ ] Et dokument, man skal vise til politiet, hvis man bliver anholdt
+    2. [x] Et dokument, der viser, om man har været straffet for visse forbrydelser
+
+    ## Hvornår levede forfatteren H.C. Andersen?
+    1. [x] 1805-1875
+    2. [ ] 1855-1925
+    3. [ ] 1905-1975
+
+    ## Hvor gammel skal man være for at blive gift i Danmark?
+    1. [ ] Mindst 15 år
+    2. [x] Mindst 18 år
+    3. [ ] Mindst 21 år
+
+    ## Hvad er det danske firma Novo Nordisk særlig kendt for at producere?
+    1. [ ] Legetøj
+    2. [ ] Vindmøller
+    3. [x] Medicin
+
+    ## Kan man blive gift i folkekirken, hvis man ikke er medlem?
+    1. [x] Ja, hvis den, man skal giftes med, er medlem
+    2. [ ] Nej, begge, der skal giftes, skal være medlemmer
+
+    ## Hvornår blev Danmark besat af tyske tropper under 2. Verdenskrig?
+    1. [ ] April 1937
+    2. [x] April 1940
+    3. [ ] April 1945
+
+    ## Hvilke lande er med i rigsfællesskabet?
+    1. [x] Danmark, Grønland og Færøerne
+    2. [ ] Danmark, Island og Norge
+
+    ## Hvordan bliver det afgjort, hvem der skal være konge eller dronning i Danmark?
+    1. [ ] Folketinget vælger den bedst kvalificerede
+    2. [x] Den nye konge eller dronning arver tronen
+    3. [ ] Det bliver afgjort gennem en folkeafstemning
+
+    ## Hvem står normalt for driften af de offentlige børnehaver og vuggestuer?
+    1. [ ] Staten
+    2. [ ] Regionerne
+    3. [x] Kommunerne
+
+    ## Hvor gamle er børn normalt, når de begynder i 0. klasse i skolen?
+    1. [ ] 3-4 år
+    2. [x] 5-6 år
+    3. [ ] 7-8 år
+
+    ## Er Danmark medlem af NATO?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad er Karen Blixen især kendt for?
+    1. [x] Hun skrev bøger
+    2. [ ] Hun lavede billedkunst
+    3. [ ] Hun spillede teater
+
+    ## Har man normalt mulighed for at få økonomisk støtte under barsels- og fædreorlov?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Må en arbejdsgiver fyre en ansat, fordi han eller hun melder sig ind i en fagforening?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvem er den øverste politiske leder af en kommune?
+    1. [x] En borgmester
+    2. [ ] En kommunaldirektør
+
+    ## Hvor mange kommuner er der i Danmark?
+    1. [ ] 68
+    2. [x] 98
+    3. [ ] 128
+
+    ## Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?
+    1. [ ] Ja
+    2. [x] Nej

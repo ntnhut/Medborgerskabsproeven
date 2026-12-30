@@ -1,0 +1,131 @@
+medborgerskabsproeven 2026 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvem laver lovene i Danmark?
+    1. [ ] Folketinget og domstolene
+    2. [x] Regeringen og Folketinget
+
+    ## Hvad er beskyttet i grundloven?
+    1. [ ] Retten til at bære våben
+    2. [ ] Retten til at have et arbejde
+    3. [x] Retten til selv at vælge religion
+
+    ## Må statsministeren udskrive folketingsvalg, selvom der kun er gået to år siden det sidste valg?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Bestemmer Folketinget normalt, hvad man får i løn i Danmark?
+    1. [ ] Ja
+    2. [x] Nej 3 Medborgerskabsprøven – 25. november 2026, kl. 11:00-11:30
+
+    ## Er der kommet flere eller færre landmænd i Danmark siden 1960?
+    1. [x] Der er kommet færre
+    2. [ ] Der er kommet flere
+
+    ## Hvilket parti var i regering flest år mellem 1929 og 1982?
+    1. [ ] Det Konservative Folkeparti
+    2. [ ] Venstre
+    3. [x] Socialdemokratiet
+
+    ## Hvilket parti er en del af Danmarks nuværende regering?
+    1. [ ] Alternativet
+    2. [ ] Enhedslisten
+    3. [x] SF
+
+    ## Er det normalt gratis at gå til tandlægen, når man er under 20 år?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilken type institution går børn normalt i, når de er fire år?
+    1. [ ] Vuggestue
+    2. [x] Børnehave 4 Medborgerskabsprøven – 25. november 2026, kl. 11:00-11:30
+
+    ## Hvor mange år går elever normalt i gymnasiet for at tage en almen studentereksamen (stx)?
+    1. [x] Tre år
+    2. [ ] Fem år
+    3. [ ] Syv år
+
+    ## Skal man betale for at låne e-bøger og lydbøger online på de kommunale biblioteker?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad er Søren Kierkegaard (1813-55) særligt kendt for?
+    1. [ ] Han var kunstmaler
+    2. [ ] Han var fysiker
+    3. [x] Han var filosof
+
+    ## Hvilken roman er skrevet af Tove Ditlevsen (1917-76)?
+    1. [x] Barndommens Gade
+    2. [ ] Den Afrikanske Farm
+
+    ## Var Danmark allieret med USA under Den Kolde Krig (cirka 1945-90)?
+    1. [x] Ja
+    2. [ ] Nej 5 Medborgerskabsprøven – 25. november 2026, kl. 11:00-11:30
+
+    ## Er Europa-Parlamentets medlemmer direkte valgt af befolkningerne i EU’s medlemslande?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvem er ikke med i det danske rigsfællesskab?
+    1. [ ] Grønland
+    2. [ ] Færøerne
+    3. [x] Island
+
+    ## Hvor tit er der valg til kommunalbestyrelser og regionsråd?
+    1. [ ] Hvert tredje år
+    2. [x] Hvert fjerde år
+    3. [ ] Hvert femte år
+
+    ## Hvad var rødstrømpe-bevægelsen en del af?
+    1. [ ] Arbejderbevægelsen i 1930’erne
+    2. [x] Kvindebevægelsen i 1970’erne
+    3. [ ] Miljøbevægelsen i 1990’erne
+
+    ## Hvor gammel skal man mindst være for at få folkepension?
+    1. [ ] 59 år
+    2. [ ] 63 år
+    3. [x] 67 år 6 Medborgerskabsprøven – 25. november 2026, kl. 11:00-11:30
+
+    ## Er folkekirken en del af den katolske kirke?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad kendetegnede blandt andet 1960’erne?
+    1. [x] Danmark havde høj økonomisk vækst
+    2. [ ] Danmark opgav sine kolonier i Afrika og Caribien
+    3. [ ] Danmark blev besat af tyske tropper
+
+    ## Hvor meget betaler man normalt i moms af de varer, man køber i butikkerne?
+    1. [ ] 5 procent
+    2. [ ] 15 procent
+    3. [x] 25 procent
+
+    ## Hvilket område mistede Danmark i 1864?
+    1. [ ] Norge
+    2. [ ] Skåne
+    3. [x] Slesvig
+
+    ## Hvilke landsdele forbinder Lillebæltsbroerne?
+    1. [x] Fyn og Jylland
+    2. [ ] Fyn og Langeland
+    3. [ ] Fyn og Sjælland 7 Medborgerskabsprøven – 25. november 2026, kl. 11:00-11:30

@@ -1,0 +1,137 @@
+medborgerskabsproeven 2025 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## På hvilke klassetrin kan man gå på efterskole?
+    1. [ ] 0., 1. og 2. klasse
+    2. [ ] 4., 5. og 6. klasse
+    3. [x] 8., 9. og 10. klasse
+
+    ## Hvor gammel skal man mindst være for at få kørekort til almindelig bil?
+    1. [x] 17 år
+    2. [ ] 19 år
+    3. [ ] 21 år
+
+    ## Hvor mange borgere i Danmark mellem 15 og 64 år har et arbejde?
+    1. [ ] Cirka to ud af fem
+    2. [ ] Cirka to ud af tre
+    3. [x] Cirka tre ud af fire
+
+    ## Hvem var Danmarks første kvindelige statsminister?
+    1. [ ] Pia Kjærsgaard
+    2. [x] Helle Thorning-Schmidt
+    3. [ ] Mette Frederiksen
+
+    ## Skal der være en folkeafstemning, hvis den danske grundlov skal ændres?
+    1. [x] Ja
+    2. [ ] Nej 3 Medborgerskabsprøven – 26. november 2025, kl. 11:00-11:30
+
+    ## Hvor mange kommuner er der i Danmark?
+    1. [ ] 19
+    2. [ ] 41
+    3. [x] 98
+
+    ## Hvilken popgruppe udgav nummeret Barbie Girl i 1990’erne?
+    1. [ ] Gasolin
+    2. [ ] Me & My
+    3. [x] Aqua
+
+    ## Hvad var Yahya Hassan (1995-2020) særligt kendt for?
+    1. [ ] Han var musiker
+    2. [x] Han var digter
+    3. [ ] Han var fodboldspiller
+
+    ## Hvilket land er ikke med i det danske rigsfællesskab?
+    1. [x] Island
+    2. [ ] Færøerne
+    3. [ ] Grønland
+
+    ## Hvilket af følgende lande var i union med Danmark over 400 år frem til 1814?
+    1. [ ] Sverige
+    2. [x] Norge
+    3. [ ] Finland 4 Medborgerskabsprøven – 26. november 2025, kl. 11:00-11:30
+
+    ## Hvilket år blev Danmark besat af tyske tropper?
+    1. [ ] 1932
+    2. [x] 1940
+    3. [ ] 1944
+
+    ## Hvad var middel-levetiden for mænd i 2024?
+    1. [ ] Cirka 70 år
+    2. [ ] Cirka 75 år
+    3. [x] Cirka 80 år
+
+    ## Hvad er moms?
+    1. [ ] En skat man betaler af sin indkomst
+    2. [x] En afgift på blandt andet varer man køber i butikkerne
+    3. [ ] Et gebyr man betaler for at bruge DR's tv- og radiokanaler
+
+    ## Hvilken slags daginstitution går børn normalt i, når de er to år?
+    1. [x] Vuggestue
+    2. [ ] Børnehave
+
+    ## Hvordan blev grænsen for fri abort ændret i 2025?
+    1. [x] Den blev sat op fra 12 til 18 uger
+    2. [ ] Den blev sat ned fra 12 til 9 uger 5 Medborgerskabsprøven – 26. november 2025, kl. 11:00-11:30
+
+    ## Hvilket farvand ligger mellem Sjælland og Sverige?
+    1. [ ] Storebælt
+    2. [ ] Lillebælt
+    3. [x] Øresund
+
+    ## Hvor meget af Danmarks areal er landbrug?
+    1. [ ] Cirka 10 procent
+    2. [ ] Cirka 35 procent
+    3. [x] Cirka 60 procent
+
+    ## Skal man være dansk statsborger for at stemme til folketingsvalg?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilket parti er ældst?
+    1. [ ] Dansk Folkeparti
+    2. [x] Det Konservative Folkeparti
+
+    ## Kan regeringen bestemme, hvordan en dommer skal dømme i en konkret retssag?
+    1. [ ] Ja
+    2. [x] Nej 6 Medborgerskabsprøven – 26. november 2025, kl. 11:00-11:30
+
+    ## Hvor mange stemmer normalt ved valg til Folketinget?
+    1. [ ] Cirka 40-50 procent
+    2. [ ] Cirka 60-70 procent
+    3. [x] Cirka 80-90 procent
+
+    ## Hvor blev danske soldater udsendt til i 1990’erne som en del af FN’s styrker?
+    1. [ ] Syrien
+    2. [x] Bosnien
+    3. [ ] Libyen
+
+    ## Hvilken verdensdel modtager størstedelen af den danske udviklingsbistand?
+    1. [x] Afrika
+    2. [ ] Asien
+    3. [ ] Sydamerika
+
+    ## Hvad hedder Danmarks kronprins?
+    1. [x] Christian
+    2. [ ] Nikolaj
+    3. [ ] Frederik
+
+    ## På hvilken dato er det grundlovsdag?
+    1. [ ] 5. april
+    2. [ ] 5. maj
+    3. [x] 5. juni 7 Medborgerskabsprøven – 26. november 2025, kl. 11:00-11:30

@@ -1,0 +1,136 @@
+medborgerskabsproeven 2020 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvor ligger Danmarks andenstørste by, Aarhus?
+    1. [ ] På Sjælland
+    2. [x] I Jylland
+    3. [ ] På Fyn
+
+    ## Hvad hedder farvandet mellem København og Sverige?
+    1. [x] Øresund
+    2. [ ] Kattegat
+    3. [ ] Lillebælt
+
+    ## Hvor mange års undervisningspligt er der i Danmark?
+    1. [ ] 7 år
+    2. [x] 10 år
+    3. [ ] 13 år
+
+    ## Hvilket land blev Danmark besat af den 9. april 1940?
+    1. [ ] Frankrig
+    2. [ ] Sverige
+    3. [x] Tyskland
+
+    ## Hvornår blev protestantismen indført i Danmark?
+    1. [ ] I 1100-tallet
+    2. [ ] I 1300-tallet
+    3. [x] I 1500-tallet
+
+    ## Hvor mange medlemmer har Folketinget?
+    1. [ ] 69
+    2. [ ] 129
+    3. [x] 179
+
+    ## Hvornår er der tradition for at samles om aftenen og tænde bål?
+    1. [ ] Til grundlovsdag
+    2. [ ] Til fastelavn
+    3. [x] Til sankthans
+
+    ## Hvilken organisation blev Danmark medlem af i 1945?
+    1. [x] FN
+    2. [ ] NATO
+    3. [ ] EU
+
+    ## Skal man være dansk statsborger for at kunne stemme til folketingsvalg i Danmark?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor stor en andel af Folketingets medlemmer er kvinder?
+    1. [ ] Ca. 20 %
+    2. [x] Ca. 40 %
+    3. [ ] Ca. 60 %
+
+    ## Hvad er værnepligt?
+    1. [x] Pligten til at være med til at forsvare Danmark
+    2. [ ] Pligten til at være med til at forsørge sin familie
+
+    ## Hvem står for driften af folkeskolerne?
+    1. [ ] Staten
+    2. [x] Kommunerne
+
+    ## Hvor ofte skal der ifølge grundloven afholdes folketingsvalg?
+    1. [ ] Mindst hvert 2. år
+    2. [x] Mindst hvert 4. år
+    3. [ ] Mindst hvert 6. år
+
+    ## Hvem vælger en tillidsrepræsentant på en arbejdsplads?
+    1. [ ] Arbejdsgiveren
+    2. [x] Medarbejderne
+
+    ## Er det gratis at låne bøger på landets folkebiblioteker?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad er den mest almindelige arbejdstid, hvis man er ansat på fuldtid?
+    1. [x] 37 timer om ugen
+    2. [ ] 42 timer om ugen
+    3. [ ] 48 timer om ugen
+
+    ## Hvilken af følgende virksomheder producerer vindmøller?
+    1. [ ] Novo Nordisk
+    2. [x] Vestas
+    3. [ ] Arla
+
+    ## Hvornår fik Danmark for første gang en kvindelig statsminister?
+    1. [ ] 1924
+    2. [ ] 1968
+    3. [x] 2011
+
+    ## Hvilken rolle har dronningen blandt andet?
+    1. [ ] Hun udpeger Folketingets formand
+    2. [x] Hun underskriver nye love sammen med en minister
+    3. [ ] Hun holder åbningstalen ved Folketingets åbning i oktober
+
+    ## Hvilken forfatter har skrevet eventyret Den Grimme Ælling?
+    1. [ ] Karen Blixen
+    2. [x] H.C. Andersen
+    3. [ ] Benny Andersen
+
+    ## Hvor mange medlemmer af Folketinget er valgt i Grønland?
+    1. [x] 2
+    2. [ ] 4
+    3. [ ] 6
+
+    ## Hvilken rettighed er sikret i grundloven?
+    1. [ ] Retten til at stifte familie
+    2. [ ] Retten til at bære våben
+    3. [x] Retten til at ytre sig
+
+    ## Har kvinder ifølge dansk lov ret til samme løn som mænd for samme arbejde?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad er en kollektiv overenskomst for privat ansatte?
+    1. [ ] En aftale mellem virksomheder og kommunalbestyrelser
+    2. [ ] En aftale mellem staten, regionerne og kommunerne
+    3. [x] En aftale mellem fagforeninger og arbejdsgiverorganisationer
+
+    ## Er det forbudt at slå børn i Danmark?
+    1. [x] Ja
+    2. [ ] Nej

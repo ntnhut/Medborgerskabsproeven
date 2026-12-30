@@ -1,0 +1,139 @@
+medborgerskabsproeven 2018 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvor stor en andel af befolkningen i Danmark er indvandrere og efterkommere?
+    1. [ ] 5-6 %
+    2. [x] 12-13 %
+    3. [ ] 19-20 %
+
+    ## Hvor mange mennesker bor der i Region Hovedstaden?
+    1. [x] Ca. 1,7 millioner
+    2. [ ] Ca. 2,8 millioner
+    3. [ ] Ca. 3,9 millioner
+
+    ## Hvad hedder farvandet mellem Jylland og Fyn?
+    1. [ ] Øresund
+    2. [ ] Kattegat
+    3. [x] Lillebælt
+
+    ## Er Danmark medlem af NATO?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor mange medlemmer har Danmark i Europa-Parlamentet?
+    1. [x] 13
+    2. [ ] 23
+    3. [ ] 33
+
+    ## Hvad er Danmarks areal (uden Grønland og Færøerne)?
+    1. [ ] Ca. 4.300 km²
+    2. [x] Ca. 43.000 km²
+    3. [ ] Ca. 430.000 km²
+
+    ## Er det gratis at være medlem af en fagforening?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad hedder Danmarks forfatning?
+    1. [x] Grundloven
+    2. [ ] Danske Lov
+    3. [ ] Kongeloven
+
+    ## Hvilken rolle har dronningen blandt andet?
+    1. [ ] Hun repræsenterer den danske regering i EU
+    2. [x] Hun underskriver nye love sammen med en minister
+    3. [ ] Hun holder åbningstalen ved Folketingets åbning i oktober
+
+    ## Hvilken rettighed er sikret i den danske grundlov?
+    1. [ ] Retten til at bære våben
+    2. [ ] Retten til at stifte familie
+    3. [x] Retten til at forsamles
+
+    ## Hvilken af følgende virksomheder producerer medicin?
+    1. [x] Novo Nordisk
+    2. [ ] Mærsk
+    3. [ ] Vestas
+
+    ## Hvor mange af medlemmerne af Folketinget er kvinder?
+    1. [ ] Ca. 20 %
+    2. [x] Ca. 40 %
+    3. [ ] Ca. 60 %
+
+    ## Hvem har ansvaret for de offentlige sygehuse?
+    1. [ ] Kommunerne
+    2. [x] Regionerne
+    3. [ ] Staten
+
+    ## Hvor mange års undervisningspligt har danske børn?
+    1. [x] 10
+    2. [ ] 12
+    3. [ ] 13
+
+    ## Hvor længe kan politiet tilbageholde en borger, der er anholdt, før borgeren skal stilles for en dommer?
+    1. [x] 24 timer
+    2. [ ] 48 timer
+    3. [ ] 72 timer
+
+    ## I forbindelse med hvilken mærkedag er der tradition for at klæde sig ud?
+    1. [ ] Sankt Hans
+    2. [ ] Påskedag
+    3. [x] Fastelavn
+
+    ## Hvornår levede forfatteren H.C. Andersen?
+    1. [ ] 1700-tallet
+    2. [x] 1800-tallet
+    3. [ ] 1900-tallet
+
+    ## Kan arbejdsgiveren forlange, at medarbejderne skal gå på deltid?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvor mange procent af lønmodtagerne i Danmark er medlem af en a-kasse?
+    1. [ ] Ca. 30 %
+    2. [ ] Ca. 50 %
+    3. [x] Ca. 70 %
+
+    ## Hvor gamle er børn normalt, når de begynder i skolen?
+    1. [ ] 3-4 år
+    2. [x] 5-6 år
+    3. [ ] 7-8 år
+
+    ## Hvornår blev protestantismen indført i Danmark?
+    1. [ ] I 1100-tallet
+    2. [ ] I 1300-tallet
+    3. [x] I 1500-tallet
+
+    ## Hvem vælger en tillidsrepræsentant på en arbejdsplads?
+    1. [x] Medarbejderne
+    2. [ ] Medarbejderne og arbejdsgiveren i forening
+    3. [ ] Arbejdsgiveren
+
+    ## Hvem var Danmarks første kvindelige statsminister?
+    1. [ ] Mette Frederiksen
+    2. [ ] Pia Kjærsgaard
+    3. [x] Helle Thorning-Schmidt
+
+    ## Hvad er Carl Nielsen særlig kendt for?
+    1. [x] Han komponerede musik
+    2. [ ] Han lavede billedkunst
+    3. [ ] Han skrev eventyr
+
+    ## Skal man være medlem af folkekirken for at blive begravet på en af folkekirkens kirkegårde?
+    1. [ ] Ja
+    2. [x] Nej

@@ -1,0 +1,137 @@
+medborgerskabsproeven 2017 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvilken organisation blev Danmark medlem af i 1945?
+    1. [ ] EU
+    2. [x] FN
+    3. [ ] NATO
+
+    ## Hvad er normalt ikke gratis for voksne i Danmark?
+    1. [ ] At gå til læge
+    2. [ ] At komme på hospitalet
+    3. [x] At gå til tandlæge
+
+    ## Hvor højt er Danmarks højeste geografiske punkt?
+    1. [ ] Ca. 590 meter
+    2. [ ] Ca. 380 meter
+    3. [x] Ca. 170 meter
+
+    ## Hvilke lande er der i det danske rigsfællesskab?
+    1. [x] Danmark, Grønland og Færøerne
+    2. [ ] Danmark, Island og Norge
+
+    ## Hvad hedder den karakterskala, der anvendes i det danske uddannelsessystem?
+    1. [ ] 13-trinsskalaen
+    2. [ ] 10-trinsskalaen
+    3. [x] 7-trinsskalaen
+
+    ## Hvor mange medlemmer har Danmark i Europa-Parlamentet?
+    1. [x] 13
+    2. [ ] 23
+    3. [ ] 33
+
+    ## Hvem har den lovgivende magt?
+    1. [x] Regeringen og Folketinget
+    2. [ ] Folketinget og domstolen
+
+    ## Hvem har normalt ansvaret for de offentlige børnehaver?
+    1. [ ] Staten
+    2. [ ] Regionerne
+    3. [x] Kommunerne
+
+    ## Hvilken rettighed fik kvinder i 1915?
+    1. [x] Retten til at stemme til den lovgivende forsamling
+    2. [ ] Retten til at få en abort til og med 12. graviditetsuge
+    3. [ ] Retten til at blive skilt fra en voldelig ægtemand
+
+    ## Hvilket land blev Danmark besat af den 9. april 1940?
+    1. [ ] England
+    2. [x] Tyskland
+    3. [ ] Sverige
+
+    ## Hvor mange procent af lønmodtagerne i Danmark er medlem af en a-kasse?
+    1. [ ] Ca. 30 %
+    2. [ ] Ca. 50 %
+    3. [x] Ca. 70 %
+
+    ## I forbindelse med hvilken mærkedag er der tradition for at brænde bål?
+    1. [x] Sankt Hans
+    2. [ ] Halloween
+    3. [ ] Fastelavn
+
+    ## Hvornår er grundloven senest blevet ændret?
+    1. [ ] 1853
+    2. [ ] 1903
+    3. [x] 1953
+
+    ## Hvordan bliver det afgjort, hvem der skal være konge eller dronning i Danmark?
+    1. [ ] Folketinget vælger den bedst kvalificerede
+    2. [x] Den nye konge eller dronning arver tronen
+    3. [ ] Det bliver afgjort gennem en folkeafstemning
+
+    ## Hvor mange medlemmer har Folketinget?
+    1. [ ] 59
+    2. [ ] 119
+    3. [x] 179
+
+    ## Hvad er et samarbejdsudvalg?
+    1. [x] Et samarbejde i en virksomhed mellem ledelsen og de ansatte
+    2. [ ] Et samarbejde mellem ledere i det offentlige og private
+
+    ## Hvad fremstiller den danske virksomhed LEGO?
+    1. [ ] Insulin
+    2. [ ] Vindmøller
+    3. [x] Byggeklodser
+
+    ## Kan man få dagpenge ved arbejdsløshed uden at være medlem af en arbejdsløshedskasse?
+    1. [x] Nej
+    2. [ ] Ja
+
+    ## Hvor mange ugers fædreorlov har fædre ret til efter fødslen?
+    1. [ ] Ingen
+    2. [x] 2 uger
+    3. [ ] 4 uger
+
+    ## Hvem er den øverste politiske leder af en kommune?
+    1. [ ] En major
+    2. [x] En borgmester
+    3. [ ] En kommunaldirektør
+
+    ## Hvad er P.S. Krøyer særlig kendt for?
+    1. [ ] Han var forfatter
+    2. [ ] Han var komponist
+    3. [x] Han var kunstmaler
+
+    ## Hvem bestemmer, hvornår der skal udskrives valg til Folketinget?
+    1. [ ] Folketingets formand
+    2. [x] Statsministeren
+
+    ## Hvilke områder mistede Danmark i 1864?
+    1. [ ] Island og Norge
+    2. [x] Skåne, Halland og Blekinge
+    3. [ ] Slesvig og Holsten
+
+    ## Hvad er en kollektiv overenskomst?
+    1. [x] En aftale mellem fagforeninger og arbejdsgivere
+    2. [ ] En aftale mellem staten, regionerne og kommunerne
+    3. [ ] En aftale mellem virksomheder og kommunalbestyrelser
+
+    ## Betyder en betinget fængselsstraf, at man skal direkte i fængsel?
+    1. [ ] Ja
+    2. [x] Nej

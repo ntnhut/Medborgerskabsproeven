@@ -1,0 +1,140 @@
+medborgerskabsproeven 2024 Maj
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvem er ikke med i det danske rigsfællesskab?
+    1. [x] Island
+    2. [ ] Færøerne
+    3. [ ] Grønland
+
+    ## Hvem var Danmarks første kvindelige statsminister?
+    1. [ ] Margrethe Vestager
+    2. [ ] Mette Frederiksen
+    3. [x] Helle Thorning-Schmidt
+
+    ## Hvilken rettighed er beskyttet af grundloven?
+    1. [ ] Retten til at bære våben
+    2. [ ] Retten til at have et arbejde
+    3. [x] Retten til selv at vælge religion
+
+    ## Hvem står for driften af de offentlige sygehuse?
+    1. [ ] Kommunerne
+    2. [x] Regionerne
+    3. [ ] Staten
+
+    ## Hvor mange kommuner er der i Danmark?
+    1. [ ] 37
+    2. [x] 98
+    3. [ ] 165
+
+    ## Fra hvilket land kom der særligt mange indvandrere til Danmark i slutningen af 1960’erne?
+    1. [ ] Rumænien
+    2. [ ] Syrien
+    3. [x] Tyrkiet
+
+    ## Hvad kendetegnede blandt andet 1960’erne?
+    1. [ ] Danmark blev besat af tyske tropper
+    2. [x] Danmark havde høj økonomisk vækst
+    3. [ ] Danmark havde kolonier i Afrika og Caribien
+
+    ## Hvilket af følgende lande var i union med Danmark over 400 år frem til 1814?
+    1. [ ] Sverige
+    2. [ ] Finland
+    3. [x] Norge
+
+    ## Hvilket parti sad i regering flest år mellem 1929 og 1982?
+    1. [x] Socialdemokratiet
+    2. [ ] Venstre
+    3. [ ] Det Konservative Folkeparti
+
+    ## Hvem er den øverste politiske leder af en kommune?
+    1. [ ] En kommunaldirektør
+    2. [x] En borgmester
+
+    ## Hvilken type vedvarende energi producerer den største andel af Danmarks el-forbrug?
+    1. [x] Vindenergi
+    2. [ ] Solenergi
+    3. [ ] Bølgeenergi
+
+    ## Hvor højt er Danmarks højeste naturlige punkt?
+    1. [x] Cirka 170 meter
+    2. [ ] Cirka 460 meter
+    3. [ ] Cirka 750 meter
+
+    ## Hvor ligger Danmarks femtestørste by, Esbjerg?
+    1. [ ] I Nordjylland
+    2. [ ] I Østjylland
+    3. [x] I Vestjylland
+
+    ## På hvilke klassetrin kan man vælge at gå på efterskole?
+    1. [ ] 0., 1. og 2. klasse
+    2. [ ] 4., 5. og 6. klasse
+    3. [x] 8., 9. og 10. klasse
+
+    ## Hvor gammel skal man mindst være for at købe cigaretter i Danmark?
+    1. [ ] 16 år
+    2. [x] 18 år
+    3. [ ] 20 år
+
+    ## Hvilket område samarbejdes der primært om i NATO?
+    1. [ ] Handelspolitik
+    2. [ ] Flygtningepolitik
+    3. [x] Forsvarspolitik
+
+    ## Hvor blev danske soldater udsendt til i 1990'erne som en del af FN's styrker?
+    1. [ ] Afghanistan
+    2. [x] Bosnien
+    3. [ ] Libyen
+
+    ## Hvor skete der et terrorangreb i 2015?
+    1. [ ] Christiansborg
+    2. [ ] Københavns Lufthavn
+    3. [x] Københavns Synagoge
+
+    ## Hvor ofte skal der være valg til Folketinget?
+    1. [x] Hvert fjerde år
+    2. [ ] Hvert femte år
+    3. [ ] Hvert sjette år
+
+    ## Hvor stor en andel af Folketingets medlemmer er kvinder?
+    1. [ ] Cirka 25 procent
+    2. [ ] Cirka 35 procent
+    3. [x] Cirka 45 procent
+
+    ## Hvor stor en del af borgere med stemmeret stemmer normalt, når der er folketingsvalg?
+    1. [ ] 40-50 procent
+    2. [ ] 60-70 procent
+    3. [x] 80-90 procent
+
+    ## For hvilken film vandt Thomas Vinterberg en Oscar i 2021?
+    1. [x] Druk
+    2. [ ] Hævnen
+    3. [ ] Nattevagten
+
+    ## Er det gratis at låne bøger på landets folkebiblioteker?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad er den mest almindelige arbejdstid, hvis man er ansat på fuld tid?
+    1. [ ] 32 timer om ugen
+    2. [x] 37 timer om ugen
+    3. [ ] 43 timer om ugen
+
+    ## Kan man gifte sig med en person af samme køn i Danmark?
+    1. [x] Ja
+    2. [ ] Nej

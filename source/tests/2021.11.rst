@@ -1,0 +1,137 @@
+medborgerskabsproeven 2021 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Kan man få arbejdsløshedsdagpenge uden at være medlem af en arbejdsløshedskasse (A-kasse)?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvilken rettighed er beskyttet af den danske grundlov?
+    1. [ ] Retten til at holde ferie
+    2. [ ] Retten til at eje våben
+    3. [x] Retten til at forsamles
+
+    ## Hvornår blev protestantismen indført i Danmark?
+    1. [ ] I 1100-tallet
+    2. [ ] I 1300-tallet
+    3. [x] I 1500-tallet
+
+    ## Hvem holder sin nytårstale den 31. december?
+    1. [x] Dronningen
+    2. [ ] Statsministeren
+
+    ## Hvad hedder farvandet mellem Fyn og Sjælland?
+    1. [x] Storebælt
+    2. [ ] Øresund
+    3. [ ] Lillebælt
+
+    ## Skal man være dansk statsborger for at stemme til folketingsvalg?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvornår kan man som hjemmeboende tidligst få SU (Statens Uddannelsesstøtte)?
+    1. [ ] Når man fylder 14 år
+    2. [ ] Når man fylder 16 år
+    3. [x] Når man fylder 18 år
+
+    ## Har en medarbejder altid krav på at arbejde deltid?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Skal forældre normalt betale for, at deres børn går i en friskole eller privatskole?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvem har den dømmende magt?
+    1. [ ] Folketinget
+    2. [ ] Regeringen
+    3. [x] Domstolene
+
+    ## Hvilken af følgende virksomheder producerer vindmøller?
+    1. [x] Vestas
+    2. [ ] Novo Nordisk
+    3. [ ] Arla
+
+    ## Hvor ofte er der valg til kommunalbestyrelser og regionsråd?
+    1. [ ] Hvert 3. år
+    2. [x] Hvert 4. år
+    3. [ ] Hvert 5. år
+
+    ## Betyder en betinget fængselsstraf, at man skal direkte i fængsel?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad er P.S. Krøyer særlig kendt for?
+    1. [ ] Han var videnskabsmand
+    2. [ ] Han var politiker
+    3. [x] Han var kunstmaler
+
+    ## Ved hvilken by i Jylland ligger Danmarks nordligste punkt Grenen?
+    1. [x] Skagen
+    2. [ ] Aarhus
+    3. [ ] Aalborg
+
+    ## I forbindelse med hvilken mærkedag klæder børn sig ud og slår katten af tønden?
+    1. [ ] Sankthans
+    2. [x] Fastelavn
+    3. [ ] Pinse
+
+    ## Hvem vælger en tillidsrepræsentant på en arbejdsplads?
+    1. [ ] Medarbejderne og arbejdsgiveren i fællesskab
+    2. [ ] Arbejdsgiveren
+    3. [x] Medarbejderne
+
+    ## Hvor mange medlemmer af Folketinget er valgt på Færøerne?
+    1. [x] 2
+    2. [ ] 4
+    3. [ ] 6
+
+    ## Ved hvilken bygning blev der begået et terrorangreb i 2015?
+    1. [ ] Københavns Hovedbanegård
+    2. [x] Københavns Synagoge
+    3. [ ] Københavns Lufthavn
+
+    ## Hvor mange regioner er Danmark opdelt i?
+    1. [ ] 3
+    2. [x] 5
+    3. [ ] 7
+
+    ## Hvem står for driften af de offentlige sygehuse?
+    1. [ ] Kommunerne
+    2. [x] Regionerne
+    3. [ ] Staten
+
+    ## Hvilket område mistede Danmark i 1864?
+    1. [ ] Norge
+    2. [ ] Skåne
+    3. [x] Slesvig
+
+    ## Hvad hedder Danmarks første kvindelige statsminister?
+    1. [ ] Pia Kjærsgaard
+    2. [ ] Mette Frederiksen
+    3. [x] Helle Thorning-Schmidt
+
+    ## Hvad fejres hvert år den 5. juni?
+    1. [ ] Kristi Himmelfart
+    2. [x] Grundlovsdag
+    3. [ ] Fastelavn
+
+    ## Hvornår er man ifølge loven myndig i Danmark?
+    1. [ ] Når man fylder 15 år
+    2. [x] Når man fylder 18 år
+    3. [ ] Når man fylder 21 år

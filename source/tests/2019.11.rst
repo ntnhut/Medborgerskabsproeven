@@ -1,0 +1,136 @@
+medborgerskabsproeven 2019 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvornår er den første grundlov fra?
+    1. [ ] 1600-tallet
+    2. [ ] 1700-tallet
+    3. [x] 1800-tallet
+
+    ## Hvilken organisation blev Danmark medlem af i 1945?
+    1. [x] Forenede Nationer (FN)
+    2. [ ] Det Europæiske Fællesskab (EF)
+    3. [ ] Nordisk Ministerråd
+
+    ## Af hvem bliver tillidsrepræsentanten på en arbejdsplads valgt?
+    1. [ ] Medarbejderne og arbejdsgiveren i fællesskab
+    2. [x] Medarbejderne
+    3. [ ] Arbejdsgiveren
+
+    ## Hvornår bliver man ifølge loven myndig?
+    1. [ ] Når man fylder 15 år
+    2. [x] Når man fylder 18 år
+    3. [ ] Når man fylder 21 år
+
+    ## Hvad hedder farvandet mellem Jylland og Fyn?
+    1. [ ] Storebælt
+    2. [ ] Øresund
+    3. [x] Lillebælt
+
+    ## Er det normalt gratis at være medlem af en fagforening?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad er den mest almindelige arbejdstid, hvis man er ansat på fuldtid?
+    1. [x] 37 timer om ugen
+    2. [ ] 40 timer om ugen
+    3. [ ] 43 timer om ugen
+
+    ## Er det normalt gratis for voksne borgere at gå til læge?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Må man danne en forening, hvis man ikke er dansk statsborger?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvem har den dømmende magt?
+    1. [ ] Regeringen
+    2. [ ] Folketinget
+    3. [x] Domstolene
+
+    ## Hvem står for driften af de offentlige vuggestuer?
+    1. [ ] Staten
+    2. [ ] Regionerne
+    3. [x] Kommunerne
+
+    ## Hvilken virksomhed producerer vindmøller?
+    1. [ ] Novo Nordisk
+    2. [x] Vestas
+    3. [ ] Velux
+
+    ## Hvor mange børn mellem tre og fem år passes uden for hjemmet?
+    1. [x] Næsten alle
+    2. [ ] Ca. tre fjerdedele
+    3. [ ] Ca. halvdelen
+
+    ## Hvordan er stemmeprocenten normalt ved valg til Europa-Parlamentet?
+    1. [ ] På samme niveau som ved folketingsvalg
+    2. [ ] Højere end ved folketingsvalg
+    3. [x] Lavere end ved folketingsvalg
+
+    ## Skal Folketingets medlemmer være medlem af et politisk parti?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvornår blev Reformationen gennemført i Danmark?
+    1. [ ] I 1100-tallet
+    2. [ ] I 1300-tallet
+    3. [x] I 1500-tallet
+
+    ## Hvad er en straffeattest?
+    1. [ ] Et dokument, man skal vise til politiet, hvis man bliver anholdt
+    2. [x] Et dokument, der viser, om man har været straffet
+
+    ## Hvor mange års undervisningspligt har danske børn?
+    1. [ ] 7 år
+    2. [x] 10 år
+    3. [ ] 13 år
+
+    ## Hvad er den højeste karakter på 7-trins-skalaen?
+    1. [ ] 7
+    2. [ ] 10
+    3. [x] 12
+
+    ## Hvornår levede forfatteren H.C. Andersen?
+    1. [x] 1805-1875
+    2. [ ] 1855-1925
+    3. [ ] 1905-1975
+
+    ## Hvortil kan man anke en afgørelse fra Byretten?
+    1. [x] Til Landsretten
+    2. [ ] Til Højesteret
+
+    ## Er undervisningen gratis på de offentlige gymnasier?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvornår blev Danmark under 2. Verdenskrig besat af tyske tropper?
+    1. [ ] I 1937
+    2. [x] I 1940
+    3. [ ] I 1945
+
+    ## Hvornår fik Danmark for første gang en kvindelig statsminister?
+    1. [ ] 1991
+    2. [ ] 2001
+    3. [x] 2011
+
+    ## Hvilken kristen højtid fejres syv uger efter påsken?
+    1. [ ] St. Bededag
+    2. [x] Pinse
+    3. [ ] Sankt Hans

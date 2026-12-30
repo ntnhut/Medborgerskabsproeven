@@ -1,0 +1,135 @@
+medborgerskabsproeven 2020 Juni
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvor ligger Danmarks tredjestørste by, Odense?
+    1. [ ] På Sjælland
+    2. [ ] I Jylland
+    3. [x] På Fyn
+
+    ## Hvor mange regioner er der i Danmark?
+    1. [ ] 3
+    2. [x] 5
+    3. [ ] 7
+
+    ## Hvad fejres hvert år den 5. juni?
+    1. [x] Grundlovsdag
+    2. [ ] Kristi Himmelfartsdag
+    3. [ ] Dronningens fødselsdag
+
+    ## Hvornår kan man som hjemmeboende tidligst få SU (Statens Uddannelsesstøtte)?
+    1. [ ] Når man fylder 14 år
+    2. [ ] Når man fylder 16 år
+    3. [x] Når man fylder 18 år
+
+    ## Hvad hedder farvandet mellem Fyn og Sjælland?
+    1. [x] Storebælt
+    2. [ ] Øresund
+    3. [ ] Lillebælt
+
+    ## Er vaccinationer mod børnesygdommene mæslinger, fåresyge og røde hunde, MFR-vaccinen, gratis?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor ofte skal der ifølge grundloven afholdes folketingsvalg?
+    1. [ ] Mindst hvert andet år
+    2. [ ] Mindst hvert tredje år
+    3. [x] Mindst hvert fjerde år
+
+    ## Hvad er et samarbejdsudvalg på en arbejdsplads?
+    1. [ ] Et samarbejde mellem medlemmer af forskellige fagforeninger
+    2. [x] Et samarbejde mellem ledelsen og de ansatte
+
+    ## Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvilken dansk arkitekt har designet lænestolen Ægget?
+    1. [x] Arne Jacobsen
+    2. [ ] Bjarke Ingels
+    3. [ ] Jan Gehl
+
+    ## Hvilket af følgende firmaer producerer medicin?
+    1. [ ] Vestas
+    2. [x] Novo Nordisk
+    3. [ ] Arla
+
+    ## Hvad hedder Danmarks første kvindelige statsminister?
+    1. [ ] Pia Kjærsgaard
+    2. [ ] Mette Frederiksen
+    3. [x] Helle Thorning-Schmidt
+
+    ## Hvor højt er det højeste naturlige punkt i det danske landskab?
+    1. [x] Ca. 170 meter
+    2. [ ] Ca. 360 meter
+    3. [ ] Ca. 550 meter
+
+    ## Hvilket af følgende landområder er ikke med i det danske rigsfællesskab?
+    1. [ ] Færøerne
+    2. [ ] Grønland
+    3. [x] Åland
+
+    ## Hvem har den lovgivende magt?
+    1. [ ] Folketinget og domstolene
+    2. [x] Regeringen og Folketinget
+
+    ## Hvornår er der tradition for, at børn klæder sig ud og slår katten af tønden?
+    1. [ ] Til sankthans
+    2. [x] Til fastelavn
+    3. [ ] Til pinse
+
+    ## Hvornår er grundloven sidst blevet ændret?
+    1. [ ] 1849
+    2. [ ] 1915
+    3. [x] 1953
+
+    ## Har fædre ret til fædreorlov efter barns fødsel?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad er Ludvig Holberg kendt for?
+    1. [ ] Han var maler
+    2. [x] Han var forfatter
+    3. [ ] Han var komponist
+
+    ## Hvilket område mistede Danmark blandt andet i 1864?
+    1. [ ] Norge
+    2. [ ] Skåne
+    3. [x] Slesvig
+
+    ## Betyder en betinget fængselsstraf, at man kan undgå at komme i fængsel?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvem holder sin nytårstale den 31. december?
+    1. [x] Dronningen
+    2. [ ] Statsministeren
+
+    ## Hvor mange medlemmer af Folketinget er valgt på Færøerne?
+    1. [x] 2
+    2. [ ] 4
+    3. [ ] 6
+
+    ## Hvilken rettighed er sikret i den danske grundlov?
+    1. [ ] Retten til at bære våben
+    2. [ ] Retten til at stifte familie
+    3. [x] Retten til at forsamles
+
+    ## Skal forældrene normalt betale noget for, at deres børn går i en friskole eller privatskole?
+    1. [x] Ja
+    2. [ ] Nej

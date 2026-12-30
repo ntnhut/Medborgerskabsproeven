@@ -1,0 +1,136 @@
+medborgerskabsproeven 2023 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Skal man være dansk statsborger for at stemme til folketingsvalg?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilken organisation blev Danmark medlem af i 1945?
+    1. [x] FN
+    2. [ ] WTO
+    3. [ ] EU
+
+    ## Hvilken popgruppe udgav nummeret 'Barbie Girl' i 1990'erne?
+    1. [ ] Gasolin
+    2. [x] Aqua
+    3. [ ] Nik & Jay
+
+    ## Hvad hedder Danmarks tredjestørste by?
+    1. [ ] Esbjerg
+    2. [ ] Aalborg
+    3. [x] Odense
+
+    ## Hvilke landsdele forbinder Lillebæltsbroen?
+    1. [ ] Fyn og Sjælland
+    2. [ ] Fyn og Langeland
+    3. [x] Fyn og Jylland
+
+    ## Må en arbejdsgiver fyre en kvinde, fordi hun er gravid?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvilket parti fik flest stemmer ved folketingsvalget i 2022?
+    1. [x] Socialdemokratiet
+    2. [ ] Dansk Folkeparti
+    3. [ ] Venstre
+
+    ## Hvad er den højeste karakter på 7-trins-skalaen, som man bruger i det danske uddannelsessystem?
+    1. [ ] 7
+    2. [ ] 10
+    3. [x] 12
+
+    ## Skal der være en folkeafstemning, hvis den danske grundlov skal ændres?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilket af følgende områder har kommunerne ansvaret for?
+    1. [x] Børnehaver
+    2. [ ] Sygehuse
+    3. [ ] Politiet
+
+    ## Hvad fejres hvert år den 5. juni?
+    1. [ ] Kristi himmelfart
+    2. [x] Grundlovsdag
+    3. [ ] Kvindernes internationale kampdag
+
+    ## Hvilket af følgende områder mistede Danmark i 1864?
+    1. [ ] Norge
+    2. [ ] Skåne
+    3. [x] Slesvig
+
+    ## Hvor mange medlemmer har Folketinget?
+    1. [ ] 87
+    2. [x] 179
+    3. [ ] 265
+
+    ## Hvor mange år går børn normalt i folkeskolen?
+    1. [x] 10 år
+    2. [ ] 12 år
+    3. [ ] 14 år
+
+    ## Hvortil kan man normalt anke en afgørelse fra byretten?
+    1. [x] Landsretten
+    2. [ ] Højesteret
+
+    ## Er flertallet af Danmarks befolkning medlem af folkekirken?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad fremstiller den danske virksomhed LEGO?
+    1. [ ] Insulin
+    2. [ ] Vindmøller
+    3. [x] Legetøj
+
+    ## Hvilket år blev Danmark besat af tyske tropper?
+    1. [ ] 1935
+    2. [x] 1940
+    3. [ ] 1945
+
+    ## Hvornår er man ifølge loven myndig i Danmark?
+    1. [ ] Når man fylder 15 år
+    2. [x] Når man fylder 18 år
+    3. [ ] Når man fylder 21 år
+
+    ## Hvilket af følgende lande er ikke med i det danske rigsfællesskab?
+    1. [ ] Færøerne
+    2. [ ] Grønland
+    3. [x] Island
+
+    ## Hvor blev danske FN-soldater udsendt til i 1990’erne som en del af FN’s styrker?
+    1. [ ] Libyen
+    2. [ ] Afghanistan
+    3. [x] Bosnien
+
+    ## Hvor mange regioner er der i Danmark?
+    1. [x] 5
+    2. [ ] 15
+    3. [ ] 25
+
+    ## Skal politiet normalt give tilladelse til, at man afholder en demonstration?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad var Yahya Hassan særligt kendt for?
+    1. [ ] Han var skuespiller
+    2. [ ] Han var fodboldspiller
+    3. [x] Han var digter
+
+    ## I hvilken type institution går børn typisk, når de er fire år
+    1. [ ] Vuggestue
+    2. [x] Børnehave

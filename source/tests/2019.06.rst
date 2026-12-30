@@ -1,0 +1,140 @@
+medborgerskabsproeven 2019 Juni
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvor højt er Danmarks højeste geografiske punkt?
+    1. [ ] Godt 380 meter
+    2. [x] Godt 170 meter
+    3. [ ] Godt 60 meter
+
+    ## Hvor tit er der valg til Europa-Parlamentet?
+    1. [x] Hvert femte år
+    2. [ ] Hvert fjerde år
+    3. [ ] Hvert tredje år
+
+    ## Hvor gammel skal man være for at kunne få statens uddannelsesstøtte (SU)?
+    1. [ ] 6 år
+    2. [ ] 12 år
+    3. [x] 18 år
+
+    ## Hvilken international organisation blev Danmark medlem af i 1949?
+    1. [ ] EU
+    2. [ ] WTO
+    3. [x] NATO
+
+    ## Hvilken af følgende ø-grupper er med i det danske rigsfællesskab?
+    1. [x] Færøerne
+    2. [ ] Ålandsøerne
+    3. [ ] Shetlandsøerne
+
+    ## Hvad er værnepligt?
+    1. [ ] Pligten til at betale skat til staten
+    2. [x] Pligten til at forsvare Danmark
+    3. [ ] Pligten til at passe på sin familie
+
+    ## Har man ifølge Grundloven ret til at danne foreninger i Danmark?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad er en kollektiv overenskomst?
+    1. [x] En aftale mellem fagforeninger og arbejdsgivere
+    2. [ ] En aftale mellem staten, regionerne og kommunerne
+    3. [ ] En aftale mellem virksomheder og kommunalbestyrelser
+
+    ## Hvor tit er der valg til Folketinget?
+    1. [ ] Mindst hvert andet år
+    2. [ ] Mindst hvert tredje år
+    3. [x] Mindst hvert fjerde år
+
+    ## Hvad er normalt ikke gratis for voksne i Danmark?
+    1. [ ] At gå til læge
+    2. [ ] At komme på hospitalet
+    3. [x] At gå til tandlæge
+
+    ## Hvordan bliver det afgjort, hvem der skal være konge eller dronning i Danmark?
+    1. [ ] Folketinget vælger den bedst kvalificerede
+    2. [ ] Det bliver afgjort gennem en folkeafstemning
+    3. [x] Den kommende konge eller dronning arver tronen
+
+    ## Hvornår er Danmarks Riges Grundlov fra?
+    1. [ ] 1649
+    2. [ ] 1749
+    3. [x] 1849
+
+    ## Hvad hedder farvandet mellem Fyn og Sjælland?
+    1. [x] Storebælt
+    2. [ ] Kattegat
+    3. [ ] Øresund
+
+    ## Kan politikerne bestemme, hvordan domstolene skal afgøre en konkret retssag?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvem har normalt forældremyndigheden over et fælles barn, når forældrene er gift med hinanden?
+    1. [ ] Faren
+    2. [ ] Moren
+    3. [x] Både faren og moren
+
+    ## Hvilken af følgende er en kristen helligdag?
+    1. [ ] Grundlovsdag
+    2. [ ] Nytår
+    3. [x] Pinse
+
+    ## Hvornår er det påske?
+    1. [x] Om foråret
+    2. [ ] Om sommeren
+    3. [ ] Om efteråret
+
+    ## Hvor gammel skal man normalt være for at blive gift i Danmark?
+    1. [ ] 15 år
+    2. [x] 18 år
+    3. [ ] 21 år
+
+    ## I hvilken pasningsordning bliver barnet passet i et privat hjem?
+    1. [ ] I en udflytterbørnehave
+    2. [x] I en dagpleje
+    3. [ ] I en SFO
+
+    ## Er undervisningen gratis på de offentlige gymnasier?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor kan man læse medicin og uddanne sig til læge?
+    1. [ ] På et erhvervsakademi
+    2. [ ] På en professionshøjskole
+    3. [x] På et universitet
+
+    ## Hvad fremstiller den danske virksomhed Vestas?
+    1. [ ] Medicin
+    2. [x] Vindmøller
+    3. [ ] Mejeriprodukter
+
+    ## Hvad er boligstøtte?
+    1. [x] Hjælp til at betale husleje
+    2. [ ] Hjælp til at renovere sin bolig
+    3. [ ] Hjælp til at finde en billig lejlighed
+
+    ## Hvor mange ugers ferie har man normalt ret til som lønmodtager i Danmark?
+    1. [ ] 1-2 ugers ferie
+    2. [ ] 3-4 ugers ferie
+    3. [x] 5-6 ugers ferie
+
+    ## Hvad er Ludvig Holberg særlig kendt for?
+    1. [x] Han var forfatter
+    2. [ ] Han var komponist
+    3. [ ] Han var kunstmaler

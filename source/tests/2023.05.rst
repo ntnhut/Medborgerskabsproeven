@@ -1,0 +1,136 @@
+medborgerskabsproeven 2023 Maj
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvem fik især betydning for højskolerne i 1800-tallet?
+    1. [ ] Ludvig Holberg
+    2. [ ] Søren Kierkegaard
+    3. [x] N.F.S. Grundtvig
+
+    ## Betyder en betinget fængselsstraf, at man skal direkte i fængsel?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvilken af følgende byer har flest indbyggere?
+    1. [x] Esbjerg
+    2. [ ] Thisted
+    3. [ ] Hjørring
+
+    ## Hvor mange medlemmer af Folketinget er valgt på Færøerne?
+    1. [x] 2
+    2. [ ] 4
+    3. [ ] 6
+
+    ## Hvornår blev grundloven sidst ændret?
+    1. [ ] 1855
+    2. [ ] 1907
+    3. [x] 1953
+
+    ## Hvilken af følgende virksomheder producerer vindmøller?
+    1. [ ] Novo Nordisk
+    2. [ ] Arla
+    3. [x] Vestas
+
+    ## Hvornår begynder eleverne i den danske folkeskole at få karakterer efter 7-trins-skalaen?
+    1. [ ] 0. klasse
+    2. [ ] 4. klasse
+    3. [x] 8. klasse
+
+    ## Hvad er P.S. Krøyer særlig kendt for?
+    1. [x] Han var kunstmaler
+    2. [ ] Han var politiker
+    3. [ ] Han var videnskabsmand
+
+    ## Hvornår blev de første jernbaner i Danmark bygget?
+    1. [ ] I 1700-tallet
+    2. [x] I 1800-tallet
+    3. [ ] I 1900-tallet
+
+    ## Hvad hedder Danmarks næststørste by?
+    1. [ ] Aalborg
+    2. [ ] Odense
+    3. [x] Aarhus
+
+    ## På hvilken årstid ligger påsken?
+    1. [x] Forår
+    2. [ ] Sommer
+    3. [ ] Efterår
+
+    ## Hvad hedder farvandet mellem København og Sverige?
+    1. [ ] Lillebælt
+    2. [ ] Kattegat
+    3. [x] Øresund
+
+    ## Hvad er Karen Blixen især kendt for?
+    1. [ ] Hun lavede film
+    2. [x] Hun skrev bøger
+    3. [ ] Hun spillede teater
+
+    ## Hvor mange indbyggere har Danmark?
+    1. [x] Cirka seks millioner
+    2. [ ] Cirka otte millioner
+    3. [ ] Cirka ti millioner
+
+    ## Hvad er værnepligt?
+    1. [x] Pligten til at forsvare Danmark
+    2. [ ] Pligten til at forsørge sin familie
+
+    ## Hvordan har antallet af landmænd i Danmark udviklet sig siden 1960?
+    1. [ ] Antallet er steget
+    2. [x] Antallet er faldet
+
+    ## Hvem var Danmarks første kvindelige statsminister?
+    1. [ ] Pia Kjærsgaard
+    2. [ ] Mette Frederiksen
+    3. [x] Helle Thorning-Schmidt
+
+    ## Skal personer over 21 år normalt selv betale en del af regningen, når de går til tandlægen?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Er Danmark medlem af NATO?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor gammel skal man mindst være for at købe cigaretter i Danmark?
+    1. [ ] 15 år
+    2. [x] 18 år
+    3. [ ] 21 år
+
+    ## Hvornår blev protestantismen indført i Danmark?
+    1. [ ] 1100-tallet
+    2. [ ] 1300-tallet
+    3. [x] 1500-tallet
+
+    ## Fik kvinder stemmeret til Folketinget med grundloven fra 1849?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvor mange ugers ferie har lønmodtagere på det danske arbejdsmarked normalt ret til?
+    1. [ ] 1-2 uger om året
+    2. [ ] 3-4 uger om året
+    3. [x] 5-6 uger om året
+
+    ## Hvor gammel skal man være for at blive gift i Danmark?
+    1. [ ] Mindst 15 år
+    2. [x] Mindst 18 år
+    3. [ ] Mindst 21 år
+
+    ## Kan man få arbejdsløshedsdagpenge, hvis man ikke er medlem af en arbejdsløshedskasse (a-kasse)?
+    1. [ ] Ja
+    2. [x] Nej

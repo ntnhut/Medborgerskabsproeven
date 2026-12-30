@@ -1,0 +1,136 @@
+medborgerskabsproeven 2024 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvem vælger en tillidsrepræsentant på en arbejdsplads?
+    1. [ ] Medarbejderne og arbejdsgiveren i fællesskab
+    2. [ ] Arbejdsgiveren
+    3. [x] Medarbejderne
+
+    ## Hvilken rettighed er beskyttet af grundloven?
+    1. [ ] Retten til at eje våben
+    2. [ ] Retten til at have et arbejde
+    3. [x] Retten til selv at vælge religion
+
+    ## Hvor gammel skal man være for at blive gift i Danmark?
+    1. [ ] Mindst 16 år
+    2. [x] Mindst 18 år
+    3. [ ] Mindst 20 år
+
+    ## Må man danne en forening, hvis man ikke er dansk statsborger?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad var rødstrømpe-bevægelsen en del af?
+    1. [ ] Arbejderbevægelsen i 1930'erne
+    2. [x] Kvindebevægelsen i 1970'erne
+    3. [ ] Miljøbevægelsen i 1990'erne
+
+    ## Under hvilken krig var Danmark besat af tyske tropper?
+    1. [ ] 1. Verdenskrig
+    2. [x] 2. Verdenskrig
+
+    ## Hvem fik Danmark økonomisk hjælp af i tiden omkring 1950 med Marshall-planen?
+    1. [ ] Storbritannien
+    2. [ ] Canada
+    3. [x] USA
+
+    ## Hvilket af følgende partier har været med i regeringen siden 2022?
+    1. [ ] Dansk Folkeparti
+    2. [x] Venstre
+    3. [ ] Det Konservative Folkeparti
+
+    ## Hvor mange medlemmer af Folketinget er valgt på Færøerne?
+    1. [x] To
+    2. [ ] Fem
+    3. [ ] Otte
+
+    ## På hvilken ø ligger Danmarks sydligste punkt?
+    1. [ ] Læsø
+    2. [ ] Fyn
+    3. [x] Falster
+
+    ## Hvilken af følgende byer har flest indbyggere?
+    1. [ ] Odense
+    2. [ ] Aalborg
+    3. [x] Aarhus
+
+    ## Hvad er Susanne Bier og Thomas Vinterberg særlig kendte for?
+    1. [x] De er filminstruktører
+    2. [ ] De er kunstmalere
+    3. [ ] De er forfattere
+
+    ## Hvem fik især betydning for højskolerne i 1800-tallet?
+    1. [x] N.F.S. Grundtvig
+    2. [ ] Søren Kierkegaard
+    3. [ ] P.S. Krøyer
+
+    ## Hvilket landområde mistede Danmark i 1658?
+    1. [ ] Shetlands-øerne
+    2. [ ] Slesvig
+    3. [x] Skåne
+
+    ## Hvornår blev Reformationen og dermed den protestantiske kristendom indført i Danmark?
+    1. [ ] 900-tallet
+    2. [ ] 1200-tallet
+    3. [x] 1500-tallet
+
+    ## Er et flertal af Danmarks befolkning medlem af Folkekirken?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvornår er grundloven sidst blevet ændret?
+    1. [ ] 1866
+    2. [ ] 1915
+    3. [x] 1953
+
+    ## Er det normalt gratis at gå til tandlægen, når man er under 20 år?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvem laver lovene i Danmark?
+    1. [ ] Folketinget og domstolene
+    2. [x] Regeringen og Folketinget
+
+    ## Må andre se, hvad man stemmer til folketingsvalg?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Hvad er moms?
+    1. [ ] En skat man betaler af sin indkomst
+    2. [x] En afgift på blandt andet varer man køber i butikkerne
+    3. [ ] Et gebyr man betaler for at kunne se DR's tv- og radiokanaler
+
+    ## Hvor mange års undervisning skal børn i Danmark normalt have?
+    1. [x] Mindst 10 år
+    2. [ ] Mindst 12 år
+    3. [ ] Mindst 14 år
+
+    ## Skal forældre normalt betale for, at deres børn går i en friskole eller privatskole?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilket land sendte Danmark soldater til i 2003 efter en invasion, der var ledet af USA?
+    1. [ ] Syrien
+    2. [x] Irak
+    3. [ ] Libyen
+
+    ## Hvor tit er der valg til kommunalbestyrelser og regionsråd?
+    1. [ ] Hvert tredje år
+    2. [x] Hvert fjerde år
+    3. [ ] Hvert femte år

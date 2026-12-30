@@ -1,0 +1,134 @@
+medborgerskabsproeven 2022 November
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvilken rettighed fik kvinder i forbindelse med grundlovsændringen i 1915?
+    1. [x] Retten til at stemme til den lovgivende forsamling
+    2. [ ] Retten til at få en abort til og med 12. graviditetsuge
+    3. [ ] Retten til at blive skilt fra en voldelig ægtemand
+
+    ## I hvilken type daginstitution går børn typisk, når de er fire år?
+    1. [ ] Vuggestue
+    2. [x] Børnehave
+
+    ## Hvad er den mest almindelige arbejdstid, hvis man er ansat på fuld tid?
+    1. [ ] 32 timer om ugen
+    2. [x] 37 timer om ugen
+    3. [ ] 42 timer om ugen
+
+    ## Hvem holder sin nytårstale den 31. december?
+    1. [x] Dronningen
+    2. [ ] Statsministeren
+
+    ## Under hvilken krig var Danmark besat af tyske tropper?
+    1. [ ] 1. Verdenskrig
+    2. [x] 2. Verdenskrig
+
+    ## Hvor mange medlemmer af Folketinget er valgt i Grønland?
+    1. [x] 2
+    2. [ ] 4
+    3. [ ] 6
+
+    ## På hvilken ø ligger Danmarks sydligste punkt?
+    1. [ ] Læsø
+    2. [ ] Samsø
+    3. [x] Falster
+
+    ## Hvilket af følgende firmaer producerer medicin?
+    1. [ ] Vestas
+    2. [x] Novo Nordisk
+    3. [ ] Arla
+
+    ## Hvornår er der tradition for, at børn slår katten af tønden?
+    1. [ ] Halloween
+    2. [ ] Pinse
+    3. [x] Fastelavn
+
+    ## Hvor mange kommuner er der i Danmark?
+    1. [ ] 18
+    2. [x] 98
+    3. [ ] 178
+
+    ## Er det forbudt at slå børn i Danmark?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvor mange stemmer normalt ved valg til Folketinget?
+    1. [ ] 40-50 procent
+    2. [ ] 60-70 procent
+    3. [x] 80-90 procent
+
+    ## Hvor mange medlemmer har Folketinget?
+    1. [ ] 69
+    2. [ ] 129
+    3. [x] 179
+
+    ## Hvilken type grøn energi producerer Danmark mest af?
+    1. [ ] Bølgeenergi
+    2. [x] Vindenergi
+    3. [ ] Solenergi
+
+    ## Hvor højt er Danmarks højeste naturlige punkt?
+    1. [x] Cirka 170 meter
+    2. [ ] Cirka 460 meter
+    3. [ ] Cirka 750 meter
+
+    ## Hvad er en straffeattest?
+    1. [ ] Et dokument, man skal vise til politiet, hvis man bliver anholdt
+    2. [x] Et dokument, der viser, om man har været straffet for forbrydelser
+
+    ## Hvornår levede forfatteren H.C. Andersen?
+    1. [ ] I 1700-tallet
+    2. [x] I 1800-tallet
+    3. [ ] I 1900-tallet
+
+    ## Er undervisningen gratis på de offentlige gymnasier?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvilken rettighed er sikret i den danske grundlov?
+    1. [ ] Retten til at stifte familie
+    2. [ ] Retten til at købe og bruge våben
+    3. [x] Retten til at sige hvad man mener
+
+    ## Kan man gifte sig med en person af det samme køn i Danmark?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Må en arbejdsgiver fyre en ansat, fordi han eller hun melder sig ind i en fagforening?
+    1. [ ] Ja
+    2. [x] Nej
+
+    ## Er vaccinationer til børn mod sygdommene mæslinger, fåresyge og røde hunde gratis?
+    1. [x] Ja
+    2. [ ] Nej
+
+    ## Hvad var Søren Kierkegaard (1813-1855) særligt kendt for?
+    1. [ ] Han var kunstmaler
+    2. [ ] Han var politiker
+    3. [x] Han var filosof
+
+    ## Hvor ligger Danmarks fjerdestørste by, Aalborg?
+    1. [ ] I Vestjylland
+    2. [ ] I Sønderjylland
+    3. [x] I Nordjylland
+
+    ## Hvornår trådte Danmarks Riges Grundlov i kraft?
+    1. [x] 1849
+    2. [ ] 1923
+    3. [ ] 1958
