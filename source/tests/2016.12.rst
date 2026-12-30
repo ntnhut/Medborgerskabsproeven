@@ -1,0 +1,136 @@
+medborgerskabsproeven 2016 December
+==========================================
+
+Hjælpemidler: Ingen
+
+Tid: 30 minutter
+
+
+
+.. quizdown::
+
+    ---
+    primary_color: orange
+    secondary_color: lightgray
+    text_color: black
+    shuffle_questions: false
+    shuffle_answers: false
+    ---
+
+    ## Hvem bestemmer, hvem der skal danne regering efter et valg?
+    1. [ ] Dronningen.
+    2. [x] Folketinget.
+    3. [ ] Domstolene.
+
+    ## Hvilken organisation blev Danmark medlem af i 1949?
+    1. [ ] FN.
+    2. [x] NATO.
+    3. [ ] EU.
+
+    ## Hvem vælger en tillidsrepræsentant på en arbejdsplads?
+    1. [x] Medarbejderne.
+    2. [ ] Medarbejderne og arbejdsgiveren i forening.
+    3. [ ] Arbejdsgiveren.
+
+    ## Hvornår er man ifølge loven myndig i Danmark?
+    1. [ ] Når man er 15 år.
+    2. [x] Når man er 18 år.
+    3. [ ] Når man er 21 år.
+
+    ## Hvad hedder farvandet mellem Jylland og Fyn?
+    1. [ ] Øresund.
+    2. [ ] Storebælt.
+    3. [x] Lillebælt.
+
+    ## Er det gratis at være medlem af en fagforening?
+    1. [ ] Ja.
+    2. [x] Nej.
+
+    ## Skal man underrette politiet, før man holder en demonstration?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Er det normalt gratis for voksne borgere at gå til læge i Danmark?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Må man danne en forening, hvis man ikke er dansk statsborger?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Hvem har den dømmende magt?
+    1. [ ] Regeringen.
+    2. [x] Domstolene.
+    3. [ ] Folketinget.
+
+    ## Hvem har ansvaret for de offentlige vuggestuer?
+    1. [x] Kommunerne.
+    2. [ ] Regionerne.
+    3. [ ] Staten.
+
+    ## Hvilken af følgende virksomheder producerer vindmøller?
+    1. [ ] Novo Nordisk.
+    2. [x] Vestas.
+    3. [ ] Mærsk.
+
+    ## Hvad er normalt den almindelige ugentlige arbejdstid ved et fuldtidsarbejde?
+    1. [ ] 27 timer om ugen.
+    2. [x] 37 timer om ugen.
+    3. [ ] 47 timer om ugen.
+
+    ## Hvordan er stemmeprocenten normalt i Danmark ved valg til Europa-Parlamentet?
+    1. [ ] På samme niveau som ved folketingsvalg.
+    2. [ ] Højere end ved folketingsvalg.
+    3. [x] Lavere end ved folketingsvalg.
+
+    ## Skal Folketingets medlemmer være medlem af et politisk parti?
+    1. [ ] Ja.
+    2. [x] Nej.
+
+    ## Hvilket år blev reformationen gennemført i Danmark?
+    1. [ ] 1066.
+    2. [ ] 1397.
+    3. [x] 1536.
+
+    ## Hvad er en straffeattest?
+    1. [ ] Et dokument, man skal vise til politiet, hvis man bliver anholdt.
+    2. [ ] Et dokument, man skal udfylde, hvis man ønsker at blive dansk statsborger.
+    3. [x] Et dokument, der viser, om man har været straffet.
+
+    ## Hvor mange års undervisningspligt har danske børn?
+    1. [ ] 7 år.
+    2. [x] 10 år.
+    3. [ ] 13 år.
+
+    ## Hvad er den højeste karakter på 7-trins-skalaen?
+    1. [ ] 7.
+    2. [ ] 10.
+    3. [x] 12.
+
+    ## Hvornår levede forfatteren H.C. Andersen?
+    1. [x] 1805-1875.
+    2. [ ] 1855-1925.
+    3. [ ] 1905-1975.
+
+    ## Mange retssager afgøres i Byretten. Hvor kan man anke en afgørelse herfra, som man er uenig i?
+    1. [x] Landsretten.
+    2. [ ] Højesteret.
+
+    ## Er undervisningen gratis på de offentlige gymnasier?
+    1. [x] Ja.
+    2. [ ] Nej.
+
+    ## Hvornår blev Danmark under 2. Verdenskrig besat af tyske tropper?
+    1. [ ] April 1937.
+    2. [x] April 1940.
+    3. [ ] April 1945.
+
+    ## Hvornår fik Danmark for første gang en kvindelig statsminister?
+    1. [ ] 1991.
+    2. [ ] 2001.
+    3. [x] 2011.
+
+    ## Hvilken kristen højtid fejres 7 uger efter påsken?
+    1. [ ] St. Bededag.
+    2. [x] Pinse.
+    3. [ ] Sankt Hans.
